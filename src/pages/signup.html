@@ -1,0 +1,42 @@
+<!--
+@title Sign Up - Netflix
+@desc Create your Netflix membership. Static recreation.
+@header minimal
+-->
+<div class="page container">
+  <h1 class="page__title">Create your account</h1>
+  <p class="page__intro">Join Netflix. Enter your details to get started. This is a static recreation with no backend, so no account is created.</p>
+
+  <div class="notice">
+    Static recreation: this form does not send data anywhere and no membership is created. On the real Netflix, this starts plan selection and payment.
+  </div>
+
+  <form class="prose signup-form-vertical" data-static-form novalidate style="max-width:28rem">
+    <div class="field field--simple">
+      <label for="signup-email">Email address</label>
+      <input type="email" name="email" id="signup-email" autocomplete="email" inputmode="email" placeholder="you@example.com">
+    </div>
+    <div class="field field--simple" style="margin-top:1rem">
+      <label for="signup-password">Password</label>
+      <input type="password" name="password" id="signup-password" autocomplete="new-password" placeholder="Create a password">
+    </div>
+    <button type="submit" class="btn btn--red btn--block" style="margin-top:1.5rem">Get Started</button>
+    <p class="field-error" data-form-status role="status" aria-live="polite"></p>
+  </form>
+
+  <section class="prose" style="margin-top:3rem" aria-labelledby="plans">
+    <h2 id="plans">Choose the plan that's right for you</h2>
+    <p>Downgrade or upgrade anytime. All plans include:</p>
+    <ul>
+      <li>Watch all you want, ad free</li>
+      <li>Recommendations just for you</li>
+      <li>Change or cancel your plan anytime</li>
+    </ul>
+    <p class="updated">Pricing shown reflects a US snapshot. On real Netflix, plans and prices vary by region. See <a href="/terms">Terms of Use</a>.</p>
+    <div class="grid" style="margin-top:1rem">
+      <article class="card"><h3>Standard with ads</h3><p><strong>$6.99</strong> / month</p></article>
+      <article class="card"><h3>Standard</h3><p><strong>$15.49</strong> / month</p></article>
+      <article class="card"><h3>Premium</h3><p><strong>$22.99</strong> / month</p></article>
+    </div>
+  </section>
+</div>

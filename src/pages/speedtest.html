@@ -1,0 +1,19 @@
+<!--
+@title Speed Test - Netflix
+@desc Check your connection speed. Static local measurement.
+-->
+<div class="page container">
+  <h1 class="page__title">Speed Test</h1>
+  <p class="page__intro">Check your download speed. On real Netflix this links to fast.com, Netflix's speed test.</p>
+
+  <div class="notice">
+    Static recreation: this measures download speed of a small local file to demonstrate the control. It does <strong>not</strong> measure your real internet connection or Netflix streaming performance. Use fast.com on the live Netflix site for that.
+  </div>
+
+  <div class="speedtest" data-speedtest style="margin-top:2rem">
+    <p class="speedtest__result"><span data-speedtest-result>0</span><span class="speedtest__unit"> Mbps</span></p>
+    <div class="progress" aria-hidden="true"><div class="progress__bar" data-speedtest-bar></div></div>
+    <button type="button" class="btn btn--red" data-speedtest-start style="margin-top:1.5rem">Run test</button>
+    <p class="field-error" data-speedtest-status role="status" aria-live="polite" style="margin-top:1rem"></p>
+  </div>
+</div>
