@@ -1,0 +1,36 @@
+<!--
+@title Contact Us - Netflix
+@desc Contact Netflix customer support.
+@alias contact
+-->
+<div class="page container">
+  <h1 class="page__title">Contact Us</h1>
+  <p class="page__intro">We're here to help. Reach Netflix customer support.</p>
+
+  <div class="grid">
+    <a class="card" href="tel:0078033218275"><h3>Call us</h3><p>007-803-321-8275</p></a>
+    <a class="card" href="/help"><h3>Help Center</h3><p>Search self-serve articles.</p></a>
+    <a class="card" href="/faq"><h3>FAQ</h3><p>Common questions.</p></a>
+  </div>
+
+  <section class="prose" style="margin-top:2.5rem" aria-labelledby="msg">
+    <h2 id="msg">Send a message</h2>
+    <form data-static-form novalidate style="max-width:32rem">
+      <div class="field field--simple">
+        <label for="c-name">Name</label>
+        <input type="text" name="name" id="c-name" autocomplete="name">
+      </div>
+      <div class="field field--simple" style="margin-top:1rem">
+        <label for="c-email">Email</label>
+        <input type="email" name="email" id="c-email" autocomplete="email" inputmode="email">
+      </div>
+      <div class="field field--simple" style="margin-top:1rem">
+        <label for="c-msg">Message</label>
+        <textarea name="message" id="c-msg" rows="5" style="width:100%;padding:0.85rem 1rem;background:rgba(255,255,255,0.1);border:1px solid var(--border-strong);border-radius:var(--radius);color:var(--text)"></textarea>
+      </div>
+      <button type="submit" class="btn btn--red" style="margin-top:1rem">Send</button>
+      <p class="field-error" data-form-status role="status" aria-live="polite"></p>
+    </form>
+    <p class="updated" style="margin-top:1rem">Static recreation: this form does not send data anywhere.</p>
+  </section>
+</div>

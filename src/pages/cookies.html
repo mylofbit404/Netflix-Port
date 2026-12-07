@@ -1,0 +1,36 @@
+<!--
+@title Cookie Preferences - Netflix
+@desc Manage cookie preferences.
+-->
+<div class="page container" data-cookie-prefs>
+  <h1 class="page__title">Cookie Preferences</h1>
+  <p class="page__intro">Choose which cookies are used. On real Netflix this opens a cookie manager. See <a href="/privacy">Privacy</a>.</p>
+
+  <div class="notice">
+    This static recreation sets <strong>no tracking or advertising cookies</strong>. The only thing stored in your browser is your language and the preferences you save here, using localStorage. Nothing is sent to any server.
+  </div>
+
+  <form class="prose" data-static-form novalidate style="max-width:36rem;margin-top:1.5rem">
+    <fieldset style="border:1px solid var(--border);border-radius:var(--radius);padding:1.25rem;margin-bottom:1rem">
+      <legend>Cookie categories</legend>
+      <label style="display:flex;gap:0.75rem;align-items:flex-start;margin-bottom:0.75rem">
+        <input type="checkbox" name="essential" checked disabled aria-label="Essential cookies" style="margin-top:0.25rem">
+        <span><strong>Essential</strong><br>Required for the site to work. Always on.</span>
+      </label>
+      <label style="display:flex;gap:0.75rem;align-items:flex-start;margin-bottom:0.75rem">
+        <input type="checkbox" name="performance" aria-label="Performance cookies" style="margin-top:0.25rem">
+        <span><strong>Performance</strong><br>Measure and improve site performance. Not used in this static build.</span>
+      </label>
+      <label style="display:flex;gap:0.75rem;align-items:flex-start;margin-bottom:0.75rem">
+        <input type="checkbox" name="functional" aria-label="Functional cookies" style="margin-top:0.25rem">
+        <span><strong>Functional</strong><br>Remember your language. Stored locally only.</span>
+      </label>
+      <label style="display:flex;gap:0.75rem;align-items:flex-start">
+        <input type="checkbox" name="advertising" aria-label="Advertising cookies" style="margin-top:0.25rem">
+        <span><strong>Advertising</strong><br>Not used in this static recreation.</span>
+      </label>
+    </fieldset>
+    <button type="button" class="btn btn--red" data-cookie-save>Save preferences</button>
+    <p class="field-error" data-cookie-status role="status" aria-live="polite" style="margin-top:1rem"></p>
+  </form>
+</div>

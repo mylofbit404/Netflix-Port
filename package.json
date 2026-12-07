@@ -1,0 +1,27 @@
+{
+  "name": "netflix-port",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Zero-dependency static recreation of the Netflix.com public marketing site. Responsive, fully clickable, Vercel-ready.",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "preview": "node scripts/serve.mjs",
+    "dev": "npm run build && npm run preview",
+    "audit": "npm audit --audit-level=info",
+    "clean": "node scripts/clean.mjs",
+    "test": "npm run build && node --test tests/",
+    "audit:browser": "node scripts/audit-browser.mjs",
+    "screenshots": "node scripts/audit-browser.mjs"
+  },
+  "keywords": [
+    "netflix",
+    "static-site",
+    "vercel",
+    "zero-dependency"
+  ]
+}

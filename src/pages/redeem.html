@@ -1,0 +1,17 @@
+<!--
+@title Redeem Gift Cards - Netflix
+@desc Redeem a Netflix gift card.
+-->
+<div class="page container">
+  <h1 class="page__title">Redeem Gift Cards</h1>
+  <p class="page__intro">Apply a Netflix gift card or code to your account.</p>
+  <div class="notice">Static recreation: no account system. Redeeming a real gift card requires a Netflix account. Buy cards at <a href="/gift-cards">Buy Gift Cards</a>.</div>
+  <form class="prose" data-static-form novalidate style="max-width:28rem;margin-top:1.5rem">
+    <div class="field field--simple">
+      <label for="gc-code">Gift card code</label>
+      <input type="text" name="code" id="gc-code" autocomplete="off" placeholder="Enter code">
+    </div>
+    <button type="submit" class="btn btn--red" style="margin-top:1rem">Redeem</button>
+    <p class="field-error" data-form-status role="status" aria-live="polite"></p>
+  </form>
+</div>
